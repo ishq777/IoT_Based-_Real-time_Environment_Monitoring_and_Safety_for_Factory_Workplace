@@ -1,6 +1,6 @@
 // API - api-F3F49AAE2A904002AF45B55564CAECCA
 
-// username - shivam.ghodake22@vit.edu
+// username - ishaaq.shaikh22@vit.edu
 // fgotoTC3RYcR2HLH
 
 // SMTP Server:  mail.smtp2go.com
@@ -35,7 +35,7 @@ void loop() {
     if (currentFlameState == LOW) {
       digitalWrite(buzz, HIGH);
       sendEmail();
-      Serial.println("Mail sent to:   shivam.ghodake22@gmail.com");
+      Serial.println("Mail sent to:   ishaaq.shaikh22@vit.edu");
     } else {
       digitalWrite(buzz, LOW);
     }
@@ -67,14 +67,14 @@ void sendEmail() {
     if (!emailResp()) return;
     client.println("ZmdvdG9UQzNSWWNSMkhMSA=="); // SMTP Password (base64 encoded)
     if (!emailResp()) return;
-    client.println("MAIL From: ghodakeshivam23@gmail.com");
+    client.println("MAIL From: ishaaq.shaikh22@vit.edu");
     if (!emailResp()) return;
-    client.println("RCPT To: shivam.ghodake22@gmail.com");
+    client.println("RCPT To: ishaaq.shaikh22@vit.edu");
     if (!emailResp()) return;
     client.println("DATA");
     if (!emailResp()) return;
-    client.println("To: shivam.ghodake22@gmail.com");
-    client.println("From: ghodakeshivam23@gmail.com");
+    client.println("To: ishaaq.shaikh22@vit.edu");
+    client.println("From: ishaaq.shaikh22@vit.edu");
     client.println("Subject: Fire Alarm\r\n");
     client.println("Attention: Fire Detected.\n");
     client.println(".");
@@ -165,14 +165,14 @@ void sendGasAlertEmail() {
     if (!emailResp()) return;
     client.println("ZmdvdG9UQzNSWWNSMkhMSA=="); // SMTP Password (base64 encoded)
     if (!emailResp()) return;
-    client.println("MAIL From: ghodakeshivam23@gmail.com");
+    client.println("MAIL From: ishaaq.shaikh22@vit.edu");
     if (!emailResp()) return;
-    client.println("RCPT To: shivam.ghodake22@gmail.com");
+    client.println("RCPT To: ishaaq.shaikh22@vit.edu");
     if (!emailResp()) return;
     client.println("DATA");
     if (!emailResp()) return;
-    client.println("To: shivam.ghodake22@gmail.com");
-    client.println("From: ghodakeshivam23@gmail.com");
+    client.println("To: ishaaq.shaikh22@vit.edu");
+    client.println("From: ishaaq.shaikh22@vit.edu");
     client.println("Subject: Gas Leakage Alert\r\n");
     client.println("Attention: Gas Leakage Detected.\n");
     client.println(".");
